@@ -1,4 +1,4 @@
-# Linear Transformations — silent Manim recreation
+# Linear Transformations 
 
 ## Video Details
 - Duration: **4 minutes 50 seconds (4:50)**

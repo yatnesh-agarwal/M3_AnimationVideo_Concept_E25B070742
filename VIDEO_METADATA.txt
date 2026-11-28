@@ -1,0 +1,8 @@
+Source file: Maths video project.mp4
+Packaged as: video/linear_transformations_final.mp4
+Duration: 280.400 seconds (4:40.4)
+Resolution: 1920x1080
+Frame rate: 30 fps
+Video: H.264
+Audio: AAC stereo, 48 kHz
+Container: MP4
